@@ -1,0 +1,1 @@
+{"author":"KK (Karthick Kannan)","description":"Personal workout tracker: 4-day rotation logging, progressive overload, week overviews, body metrics and an Amazon Music bar. Built, used and evolved in real training.","engines":{"node":">=18"},"name":"workout-tracker","private":true,"scripts":{"test":"node --test tests/*.test.js"},"type":"module","version":"1.0.0"}

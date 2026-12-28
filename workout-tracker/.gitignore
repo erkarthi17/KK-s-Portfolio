@@ -1,0 +1,10 @@
+# Personal data and hosted-artifact build artefacts never go to GitHub
+app.db
+*.db
+audits/
+.space-build/
+.space-build-cvm/
+.harness/
+node_modules/
+*.muse-github-snapshot-sync.json
+*.muse-github-snapshot-sync.json.tmp-*
